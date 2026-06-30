@@ -1,0 +1,31 @@
+parameters:
+    app.available_locales:
+        en: 'English'
+        sk: 'Slovenčina'
+        cs: 'Čeština'
+        de: 'Deutsch'
+        es: 'Español'
+        fr: 'Français'
+        it: 'Italiano'
+        nl: 'Nederlands'
+        pl: 'Polski'
+        ro: 'Română'
+
+    app.locale_countries:
+        SK: 'sk'
+        CZ: 'cs'
+        DE: 'de'
+        AT: 'de'
+        ES: 'es'
+        FR: 'fr'
+        IT: 'it'
+        NL: 'nl'
+        PL: 'pl'
+        RO: 'ro'
+        GB: 'en'
+        US: 'en'
+        IE: 'en'
+        AU: 'en'
+        CA: 'en'
+
+    app.wiotap_link_base: '%env(WIOTAP_LINK_BASE)%'

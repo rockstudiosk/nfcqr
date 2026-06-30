@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo — Sign in</title>
+    <style>
+        :root { --primary: #3980D9; --accent: #F90865; }
+        * { box-sizing: border-box; }
+        body { font-family: system-ui, -apple-system, sans-serif; background: #f3f4f6; margin: 0;
+               min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+        .card { background: #fff; padding: 2.5rem; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.08);
+                width: 100%; max-width: 360px; }
+        .brand { font-size: 1.5rem; font-weight: 700; color: var(--primary); margin: 0 0 1.5rem; text-align: center; }
+        label { display: block; font-size: .85rem; font-weight: 600; color: #374151; margin-bottom: .35rem; }
+        input { width: 100%; padding: .65rem .75rem; border: 1px solid #d1d5db; border-radius: 8px;
+                margin-bottom: 1rem; font-size: .95rem; }
+        button { width: 100%; padding: .7rem; background: var(--primary); color: #fff; border: none;
+                 border-radius: 8px; font-size: .95rem; font-weight: 600; cursor: pointer; }
+        button:hover { filter: brightness(1.05); }
+        .error { background: #fee2e2; color: #b91c1c; padding: .6rem .75rem; border-radius: 8px;
+                 font-size: .85rem; margin-bottom: 1rem; }
+    </style>
+</head>
+<body>
+    <form class="card" method="post">
+        <h1 class="brand">Demo Portal</h1>
+
+        {% if error %}
+            <div class="error">{{ error.messageKey|trans(error.messageData, 'security') }}</div>
+        {% endif %}
+
+        <label for="username">Email</label>
+        <input type="email" id="username" name="_username" value="{{ last_username }}" autocomplete="email" required autofocus>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="_password" autocomplete="current-password" required>
+
+        <input type="hidden" name="_csrf_token" value="{{ csrf_token('authenticate') }}">
+
+        <button type="submit">Sign in</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,75 @@
+###> symfony/framework-bundle ###
+/.env.local
+/.env.local.php
+/.env.*.local
+/.env.dev
+/config/secrets/prod/prod.decrypt.private.php
+/public/bundles/
+/var/
+/vendor/
+###< symfony/framework-bundle ###
+
+###> symfony/phpunit-bridge ###
+.phpunit.result.cache
+/phpunit.xml
+###< symfony/phpunit-bridge ###
+
+###> phpunit/phpunit ###
+/.phpunit.cache/
+###< phpunit/phpunit ###
+
+###> symfony/asset-mapper ###
+/public/assets/
+/assets/vendor/
+###< symfony/asset-mapper ###
+
+###> friendsofphp/php-cs-fixer ###
+/.php-cs-fixer.php
+/.php-cs-fixer.cache
+###< friendsofphp/php-cs-fixer ###
+
+###> phpstan/phpstan ###
+/phpstan.neon
+/.phpstan.cache/
+###< phpstan/phpstan ###
+
+# Composer
+/auth.json
+
+# Symfony CLI
+/.php-version
+/.symfony/
+
+# Local databases and dumps
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+
+# Credentials and key material (FCM, Cloudflare, etc.)
+/*-credentials.json
+/firebase-adminsdk*.json
+/*.pem
+/*.key
+
+# IDE / editor
+/.cursor/
+/.idea/
+/.vscode/
+/.fleet/
+/.nova/
+/.zed/
+*.iml
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Front-end build artifacts (if added later)
+/node_modules/
+/public/build/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*

@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="{{ locale }}">
+<body style="font-family: system-ui, sans-serif; color: #111827; line-height: 1.5;">
+    <h1 style="color: #3980D9;">Demo Portal</h1>
+    <p>{{ ('mail.activation_code.greeting')|trans({}, 'messages', locale) }} {{ customer.name ?? customer.email }},</p>
+    <p>{{ ('mail.activation_code.intro')|trans({}, 'messages', locale) }}</p>
+    <p style="font-size: 1.6rem; font-weight: 700; letter-spacing: .12em; background: #f3f4f6;
+              padding: 1rem 1.25rem; border-radius: 8px; display: inline-block;">{{ code }}</p>
+    <p>{{ ('mail.activation_code.outro')|trans({}, 'messages', locale) }}</p>
+</body>
+</html>

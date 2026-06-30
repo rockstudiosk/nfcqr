@@ -1,0 +1,123 @@
+enums:
+    device_type:
+        FB: Facebook
+        GR: Google Reviews
+        IG: Instagram
+        TA: TripAdvisor
+        TT: TikTok
+        WEB: Web
+    device_status:
+        generated: Generated
+        registered: Registered
+        live: Live
+        blocked: Blocked
+        retired: Retired
+    product_form:
+        stand: Stand
+        sticker: Sticker
+        tag: Tag
+    order_status:
+        pending: Pending
+        paid: Paid
+        fulfilled: Fulfilled
+        refunded: Refunded
+        cancelled: Cancelled
+
+admin:
+    navigation:
+        dashboard: Dashboard
+        production: NFC/QR
+        commerce: Commerce
+        tracking: Tracking
+        configuration: Configuration
+    resources:
+        device: device
+        devices: Devices
+        production_batch: production batch
+        production_batches: Production batches
+        customer: customer
+        customers: Customers
+        order: order
+        orders: Orders
+        redirect: redirect
+        redirects: Redirects
+        allowed_target: allowed target
+        allowed_targets: Allowed targets
+        milestone_rule: milestone rule
+        milestone_rules: Milestone rules
+        scan_event: scan event
+        scan_events: Scan events
+        scan_stat: daily statistic
+        scan_stats: Daily statistics
+    pages:
+        send_notification: Send notification
+    dashboard:
+        intro: Welcome to the Demo Portal admin panel.
+    fields:
+        target_url: Target URL
+        target_domain: Domain
+        is_active: Active
+        deactivated_at: Deactivated
+        public_id: Public ID
+        device_type: Type
+        product_form: Form
+        status: Status
+        customer: Customer
+        label: Label
+        batch: Batch
+        registered_at: Registered
+        name: Name
+        email: Email
+        title: Title
+        body: Body
+        locale: Language
+        shopify_id: Shopify ID
+        created_at: Created
+        deleted_at: Deleted
+        manufactured_at: Manufactured
+        received_at: Received
+        fulfilled_at: Fulfilled
+        synced_at: Synced
+        domain_pattern: Domain pattern
+        notes: Notes
+        device: Device
+        scanned_at: Scanned at
+        source: Source
+        is_bot: Bot
+        ua_family: Browser
+        country_code: Country
+        stat_date: Date
+        human_scans: Human scans
+        bot_scans: Bot scans
+    actions:
+        export: Export for production
+        generate: Generate devices
+        mark_received: Mark received
+        delete_generated: Delete generated
+        send_activation_code: Send activation code
+        send: Send
+    allowed_target:
+        domain_help: "'facebook.com' matches that exact host; '*.facebook.com' matches subdomains. Never a substring."
+    redirect:
+        domain_help: Derived automatically from the target URL.
+    flash:
+        activation_code_sent: Activation code issued and emailed to the customer.
+        broadcast_sent: Broadcast notification dispatched.
+        broadcast_count: '%count% push message(s) dispatched.'
+    timeline:
+        generated: Generated
+        registered: Registered
+        live: Went live
+        redirect_changed: Redirect changed
+        blocked: Blocked
+        unblocked: Unblocked
+        retired: Retired
+        deactivated: Deactivated
+        note: Note
+
+mail:
+    activation_code:
+        subject: Your Demo Portal activation code
+        greeting: Hello
+        intro: Use the code below to sign in to the Demo Portal app and activate your devices.
+        outro: The code stays valid for future sign-ins — keep this email.

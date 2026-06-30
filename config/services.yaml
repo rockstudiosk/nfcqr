@@ -1,0 +1,32 @@
+parameters:
+    # Cloudflare KV (transactional outbox relay → edge).
+    cloudflare.account_id: '%env(CLOUDFLARE_ACCOUNT_ID)%'
+    cloudflare.kv_namespace_id: '%env(CLOUDFLARE_KV_NAMESPACE_ID)%'
+    cloudflare.kv_api_token: '%env(CLOUDFLARE_KV_API_TOKEN)%'
+    app.default_locale: '%env(APP_LOCALE)%'
+
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+        bind:
+            string $cloudflareAccountId: '%cloudflare.account_id%'
+            string $cloudflareNamespaceId: '%cloudflare.kv_namespace_id%'
+            string $cloudflareApiToken: '%cloudflare.kv_api_token%'
+            string $defaultLocale: '%app.default_locale%'
+            array $availableLocales: '%app.available_locales%'
+            array $localeCountries: '%app.locale_countries%'
+            string $fcmProjectId: '%env(FCM_PROJECT_ID)%'
+            string $fcmCredentials: '%env(FCM_CREDENTIALS)%'
+
+    App\:
+        resource: '../src/'
+        exclude:
+            - '../src/DependencyInjection/'
+            - '../src/Entity/'
+            - '../src/Kernel.php'
+            - '../src/Dto/'
+
+    App\Controller\:
+        resource: '../src/Controller/'
+        tags: ['controller.service_arguments']

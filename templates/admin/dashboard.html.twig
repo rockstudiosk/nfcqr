@@ -1,0 +1,27 @@
+{% extends '@EasyAdmin/page/content.html.twig' %}
+
+{% block content_title %}Demo — {{ 'admin.navigation.dashboard'|trans }}{% endblock %}
+
+{% block main %}
+    <p class="lead">{{ 'admin.dashboard.intro'|trans }}</p>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card mb-3">
+                <div class="card-header">{{ 'admin.navigation.production'|trans }}</div>
+                <div class="card-body">{{ 'admin.resources.devices'|trans }} · {{ 'admin.resources.production_batches'|trans }}</div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card mb-3">
+                <div class="card-header">{{ 'admin.navigation.commerce'|trans }}</div>
+                <div class="card-body">{{ 'admin.resources.customers'|trans }} · {{ 'admin.resources.orders'|trans }}</div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card mb-3">
+                <div class="card-header">{{ 'admin.navigation.tracking'|trans }}</div>
+                <div class="card-body">{{ 'admin.resources.scan_events'|trans }} · {{ 'admin.resources.scan_stats'|trans }}</div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
